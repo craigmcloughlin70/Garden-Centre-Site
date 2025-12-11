@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GreenLeaf Garden Centre</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Garden centre offering plants, tools, soil, and expert landscaping advice." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a class="logo" href="index.html">GreenLeaf</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cart-link" href="products.html#cart" aria-label="View cart">
+        🛒 <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Grow with confidence</h1>
+        <p>Quality plants, tools, and tailored landscaping advice to bring your outdoor spaces to life.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="products.html">Shop now</a>
+          <a class="btn" href="services.html">Book services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2>Featured products</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="images/roses.jpg" alt="Red rose bush" />
+          <h3>Red Rose Bush</h3>
+          <p class="price">$24.95</p>
+          <button class="btn add-to-cart" data-id="p1" data-name="Red Rose Bush" data-price="24.95">Add to cart</button>
+        </article>
+        <article class="card">
+          <img src="images/potting-mix.jpg" alt="Premium potting mix bag" />
+          <h3>Premium Potting Mix 25L</h3>
+          <p class="price">$12.50</p>
+          <button class="btn add-to-cart" data-id="p2" data-name="Premium Potting Mix 25L" data-price="12.50">Add to cart</button>
+        </article>
+        <article class="card">
+          <img src="images/garden-tools.jpg" alt="Garden tool set" />
+          <h3>Garden Tool Set</h3>
+          <p class="price">$39.00</p>
+          <button class="btn add-to-cart" data-id="p3" data-name="Garden Tool Set" data-price="39.00">Add to cart</button>
+        </article>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="products.html">Browse all products</a>
+      </div>
+    </section>
+
+    <section class="services-overview container">
+      <h2>Services</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="images/landscaping.jpg" alt="Landscaping consultation" />
+          <h3>Landscaping advice</h3>
+          <p>On-site or virtual consults tailored to your space, climate, and budget.</p>
+          <a class="btn" href="services.html#landscaping">Learn more</a>
+        </article>
+        <article class="card">
+          <img src="images/garden-design.jpg" alt="Garden design plan" />
+          <h3>Garden design</h3>
+          <p>Concept plans, planting palettes, and maintenance schedules.</p>
+          <a class="btn" href="services.html#design">Learn more</a>
+        </article>
+        <article class="card">
+          <img src="images/maintenance.jpg" alt="Garden maintenance service" />
+          <h3>Maintenance</h3>
+          <p>Seasonal pruning, soil health checks, and pest management.</p>
+          <a class="btn" href="services.html#maintenance">Learn more</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <h2>Get seasonal tips and specials</h2>
+        <form id="newsletter-form" class="inline-form" aria-label="Newsletter signup">
+          <label class="sr-only" for="newsletter-email">Email</label>
+          <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+          <button class="btn primary" type="submit">Subscribe</button>
+        </form>
+        <p id="newsletter-msg" class="form-msg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>GreenLeaf Garden Centre</strong>
+        <p>Open 7 days • Click & collect • Local delivery</p>
+      </div>
+      <div>
+        <p><a href="contact.html">Find us</a> • <a href="services.html">Book services</a></p>
+        <p>&copy; <span id="year"></span> GreenLeaf</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

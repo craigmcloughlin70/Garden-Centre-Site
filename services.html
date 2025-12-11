@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services | GreenLeaf Garden Centre</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Landscaping advice, garden design, and maintenance services." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a class="logo" href="index.html">GreenLeaf</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="products.html">Shop</a></li>
+          <li><a class="active" href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cart-link" href="products.html#cart" aria-label="View cart">
+        🛒 <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Services</h1>
+
+    <section class="service" id="landscaping">
+      <h2>Landscaping advice</h2>
+      <p>Get tailored, practical recommendations for plant selection, layout, soil health, and water-efficient irrigation—suited to your local climate and lifestyle.</p>
+      <ul class="bullets">
+        <li><strong>Format:</strong> On-site or virtual consult (60–90 minutes)</li>
+        <li><strong>Deliverables:</strong> Summary report with recommendations and plant list</li>
+        <li><strong>Starting price:</strong> $149</li>
+      </ul>
+    </section>
+
+    <section class="service" id="design">
+      <h2>Garden design</h2>
+      <p>From concept to planting palettes and maintenance schedules, we’ll help shape spaces that thrive across seasons.</p>
+      <ul class="bullets">
+        <li><strong>Format:</strong> Concept plan + optional detailed drawings</li>
+        <li><strong>Deliverables:</strong> Mood board, plant palette, seasonal care plan</li>
+        <li><strong>Starting price:</strong> $649</li>
+      </ul>
+    </section>
+
+    <section class="service" id="maintenance">
+      <h2>Maintenance</h2>
+      <p>Keep your garden healthy with scheduled pruning, pest management, fertilising, and soil checks.</p>
+      <ul class="bullets">
+        <li><strong>Format:</strong> One-off or subscription visits</li>
+        <li><strong>Deliverables:</strong> Visit report and next-steps checklist</li>
+        <li><strong>Starting price:</strong> $99 per visit</li>
+      </ul>
+    </section>
+
+    <section class="booking">
+      <h2>Request a booking</h2>
+      <form id="booking-form" novalidate aria-label="Service booking request">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" />
+          </div>
+          <div class="form-field">
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Landscaping advice</option>
+              <option>Garden design</option>
+              <option>Maintenance</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="details">Project details</label>
+          <textarea id="details" name="details" rows="5" placeholder="Tell us about your space, goals, and timeline." required></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="preferred-date">Preferred date</label>
+            <input id="preferred-date" name="preferred-date" type="date" />
+          </div>
+          <div class="form-field">
+            <label for="location">Location</label>
+            <input id="location" name="location" placeholder="Suburb, postcode" />
+          </div>
+        </div>
+        <button class="btn primary" type="submit">Submit request</button>
+        <p id="booking-msg" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="small">We’ll reply within 1 business day with availability and next steps.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>GreenLeaf Garden Centre</strong>
+        <p>Expert advice • Local delivery • Friendly support</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year"></span> GreenLeaf</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

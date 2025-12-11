@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | GreenLeaf Garden Centre</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Contact, opening hours, location, and FAQs." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a class="logo" href="index.html">GreenLeaf</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cart-link" href="products.html#cart" aria-label="View cart">
+        🛒 <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+
+    <section class="contact-grid">
+      <div>
+        <h2>Find us</h2>
+        <p><strong>Address:</strong> 123 Garden Lane, Greenfield</p>
+        <p><strong>Phone:</strong> (02) 1234 5678</p>
+        <p><strong>Email:</strong> hello@greenleafgardens.com</p>
+        <p><strong>Hours:</strong> Mon–Sun 9:00–17:00</p>
+        <div class="map-placeholder">Map placeholder (embed Google Maps here)</div>
+      </div>
+      <div>
+        <h2>Message us</h2>
+        <form id="contact-form" novalidate aria-label="Contact form">
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" required />
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" type="email" required />
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" rows="5" required></textarea>
+          </div>
+          <button class="btn primary" type="submit">Send</button>
+          <p id="contact-msg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h2>FAQs</h2>
+      <details>
+        <summary>Do you offer delivery?</summary>
+        <p>Yes—local delivery within 20km. Fees calculated at checkout.</p>
+      </details>
+      <details>
+        <summary>Can you help choose plants for my garden?</summary>
+        <p>Absolutely. Book landscaping advice for personalised recommendations.</p>
+      </details>
+      <details>
+        <summary>Do you source native plants?</summary>
+        <p>We stock a wide range and can order specific species on request.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>GreenLeaf Garden Centre</strong>
+        <p>Community-first gardening since 2008</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year"></span> GreenLeaf</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

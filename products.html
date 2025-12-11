@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop | GreenLeaf Garden Centre</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Shop plants, seeds, soil, pots, tools, and garden care products." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a class="logo" href="index.html">GreenLeaf</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a class="active" href="products.html">Shop</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cart-link" href="#cart" aria-label="View cart">
+        🛒 <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Shop</h1>
+
+    <section class="filters">
+      <div class="filters-row">
+        <div class="filter-group">
+          <label for="search">Search</label>
+          <input id="search" type="text" placeholder="e.g., lavender, potting mix" />
+        </div>
+        <div class="filter-group">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="all">All</option>
+            <option value="plants">Plants</option>
+            <option value="seeds">Seeds</option>
+            <option value="soil">Soil & compost</option>
+            <option value="pots">Pots & planters</option>
+            <option value="tools">Tools</option>
+            <option value="care">Fertiliser & care</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="sort">Sort</label>
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name-asc">Name: A–Z</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section id="products-grid" class="grid products-grid" aria-live="polite"></section>
+
+    <section id="cart" class="cart">
+      <h2>Your cart</h2>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <p><strong>Subtotal:</strong> <span id="cart-subtotal">$0.00</span></p>
+        <div class="cart-actions">
+          <button class="btn" id="clear-cart">Clear cart</button>
+          <button class="btn primary" id="checkout">Checkout</button>
+        </div>
+        <p class="small">Note: Demo checkout. Connect to your payment provider to accept orders.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>GreenLeaf Garden Centre</strong>
+        <p>Local delivery within 20km • Free click & collect</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year"></span> GreenLeaf</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
